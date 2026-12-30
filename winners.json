@@ -1,0 +1,30 @@
+[
+  {
+    "prize": "Giải đặc biệt",
+    "rank": 1,
+    "name": "Đào Thuý Mỹ",
+    "id": "NV0014",
+    "time": "2026-12-30T09:24:17.691Z"
+  },
+  {
+    "prize": "Giải nhất",
+    "rank": 1,
+    "name": "Ngô Hoàng Hồ",
+    "id": "NV0015",
+    "time": "2026-12-30T09:25:41.425Z"
+  },
+  {
+    "prize": "Giải nhì",
+    "rank": 1,
+    "name": "Nguyễn Trung Hiếu",
+    "id": "NV0010",
+    "time": "2026-12-30T09:26:12.713Z"
+  },
+  {
+    "prize": "Giải ba",
+    "rank": 1,
+    "name": "Trần Nguyễn Hoàng Lộc",
+    "id": "NV0007",
+    "time": "2026-12-30T09:26:50.491Z"
+  }
+]

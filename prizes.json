@@ -1,0 +1,8 @@
+{
+  "prizes": [
+    { "name": "Giải đặc biệt", "count": 1 },
+    { "name": "Giải nhất", "count": 1 },
+    { "name": "Giải nhì", "count": 1 },
+    { "name": "Giải ba", "count": 2 }
+  ]
+}
